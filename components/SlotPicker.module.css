@@ -1,0 +1,117 @@
+.container {
+  margin-top: 1.5rem;
+}
+
+.heading {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+}
+
+.emptyState {
+  padding: 2.5rem 1.5rem;
+  text-align: center;
+  background: var(--bg-card);
+  border: 1px dashed var(--border-color);
+  border-radius: 12px;
+  color: var(--text-secondary);
+}
+
+.emptyIcon {
+  width: 36px;
+  height: 36px;
+  margin: 0 auto 0.75rem auto;
+  color: var(--text-muted);
+}
+
+.emptyText {
+  font-size: 0.95rem;
+}
+
+.dateGroups {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.dateGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.dateLabel {
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-secondary);
+}
+
+.slotsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  gap: 0.75rem;
+}
+
+.slotButton {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem 0.5rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  text-align: center;
+}
+
+.slotButton:hover:not(:disabled) {
+  border-color: var(--accent-color);
+  background: var(--bg-card-hover);
+  transform: translateY(-1px);
+}
+
+.slotButton.selected {
+  border-color: var(--accent-color);
+  background: var(--bg-selected);
+  box-shadow: 0 0 0 1px var(--accent-color);
+}
+
+.slotButton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  background: var(--bg-main);
+  border-color: var(--border-color);
+}
+
+.timeLabel {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.selected .timeLabel {
+  color: var(--accent-color);
+}
+
+.availabilityLabel {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  margin-top: 0.25rem;
+}
+
+.selected .availabilityLabel {
+  color: var(--accent-color);
+  opacity: 0.8;
+}
+
+.soldOutBadge {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--accent-error);
+  margin-top: 0.25rem;
+}
